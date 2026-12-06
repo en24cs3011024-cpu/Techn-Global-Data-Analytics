@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing retail sales, profitability, discounting impact, and regional performance using the Superstore Sales dataset.
 
-![Dashboard Overview](dashboard_overview.png)
+![Dashboard Overview](dashboard_overview.png.png)
 
 ## 1. Key KPIs
 * **Total Sales:** ~$2.30M
